@@ -5,23 +5,23 @@
 class Kage < Formula
   desc "Cross-platform terminal media client for Emby / Jellyfin (MPV + Heartbeat Sync)"
   homepage "https://github.com/toSuite/kage"
-  version "0.1.1"
+  version "0.1.2"
   license "MIT"
 
   depends_on "mpv"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/toSuite/kage/releases/download/v0.1.1/kage_0.1.1_darwin_amd64.tar.gz"
-      sha256 "fd0ad3adeb75232b2a9ef63eea3470021a466ac71166db134fd92fbdcc027907"
+      url "https://github.com/toSuite/kage/releases/download/v0.1.2/kage_0.1.2_darwin_amd64.tar.gz"
+      sha256 "2d7798d04f63ff2aa2a27e23908a62266a631668c2a752cd5947799b447583c4"
 
       define_method(:install) do
         bin.install "kage"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/toSuite/kage/releases/download/v0.1.1/kage_0.1.1_darwin_arm64.tar.gz"
-      sha256 "44ab5b0b76fbc9e21e09d9ef227e8dc01bfb472dd84509ba92065e994e8e3c4b"
+      url "https://github.com/toSuite/kage/releases/download/v0.1.2/kage_0.1.2_darwin_arm64.tar.gz"
+      sha256 "735667e4d5c8ad597232f99b592d5c1d85288a9df5d00f3722cbf330187591a2"
 
       define_method(:install) do
         bin.install "kage"
@@ -31,15 +31,15 @@ class Kage < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/toSuite/kage/releases/download/v0.1.1/kage_0.1.1_linux_amd64.tar.gz"
-      sha256 "94a77acd1c1a0aea699d5759c0678c5ce04482cdf6a9dd52d1c905585be817ee"
+      url "https://github.com/toSuite/kage/releases/download/v0.1.2/kage_0.1.2_linux_amd64.tar.gz"
+      sha256 "91362dc4a6b53a9515f7e84d5ba2485f6bf4be21faf543a3ad6a059f80d05acc"
       define_method(:install) do
         bin.install "kage"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/toSuite/kage/releases/download/v0.1.1/kage_0.1.1_linux_arm64.tar.gz"
-      sha256 "f12e3d2a7eb824e1b3c37abbb84b08ec2bf9f66c4e168ae76ff23dfc4cb7499e"
+      url "https://github.com/toSuite/kage/releases/download/v0.1.2/kage_0.1.2_linux_arm64.tar.gz"
+      sha256 "1a97bd0039cae5f724cbfc1c2f796226f247b17d1979e31ce53ef2dc9c91eec4"
       define_method(:install) do
         bin.install "kage"
       end
